@@ -66,6 +66,7 @@
 - [venkat2789/maestro-ui-automation](https://github.com/venkat2789/maestro-ui-automation) - Sample Maestro flows and an APK for exploring the tool.
 - [alexanderhodes/react-native-cli-maestro-example](https://github.com/alexanderhodes/react-native-cli-maestro-example) - Example repository testing a React Native CLI app with Maestro.
 - [facebook/react-native](https://github.com/facebook/react-native/blob/main/packages/rn-tester/.maestro) - React Native's own end-to-end tests, written with Maestro.
+- [gemwalletcom/wallet](https://github.com/gemwalletcom/wallet/tree/main/maestro) - Cross-platform (iOS and Android) Maestro smoke flows for Gem Wallet, an open-source crypto wallet app: create/import wallet, send, swap, buy/sell, run in CI.
 
 ## Community Contributions
 
