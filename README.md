@@ -40,7 +40,7 @@
 - [Qualflare Maestro Reporter](https://github.com/Qualflare/qualflare-maestro) - Wraps `maestro test` and turns its JUnit XML and debug output into a report with a step per command, screenshots on the step that took them, and tags from the flow's YAML.
 - [Shotfleet](https://shotfleet.com) - macOS CLI built on Maestro flows: runs one English flow in every language on iOS simulators and Android emulators, then checks each screenshot's language.
 - [Qase](https://developers.qase.io/docs/qase-cli#upload-test-results) - Uploads Maestro 2.x run results to Qase test management with the qasectl CLI: one result per flow, nested steps, screenshots, and test case links from flow properties.
-- [TapCap](https://tapcap.dev) - Shows every touch in a Maestro flow, styled however you like, with impressive Metal shader effects built in. Records the flow on an iOS simulator or Android emulator with no changes to your app, and can turn it into an App Store preview.
+- [TapCap](https://tapcap.dev) - Shows every touch in a Maestro flow, with effects that glow, throw sparks, and bend the screen like water. Records on an iOS simulator or Android emulator with no changes to your app, and can turn the flow into an App Store preview.
 
 ## Showcases
 
